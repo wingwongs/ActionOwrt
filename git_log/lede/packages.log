@@ -1,25 +1,25 @@
 <details> <summary> <b>packages new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/coolsnowwolf/packages/compare/51c86b499c149255c8b04821f6f6726705dc3772...22bc97f148542e03c1de3e30d95f82107ae582f4)  
+#### [:mega: Full Changelog. ](https://github.com/coolsnowwolf/packages/compare/22bc97f148542e03c1de3e30d95f82107ae582f4...ebf77af5ce221e140ee4eb5f1dba3705aaf2df45)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-22bc97f1|coolsnowwolf|Fri Nov 6 12:18:10 2026 +0800|multimedia: add missing video feed dependencies
-970d7296|coolsnowwolf|Tue Nov 3 15:02:50 2026 +0800|mihomo: fix source mirror hash to avoid repeated rebuilds
-bbe00470|coolsnowwolf|Tue Nov 3 13:49:32 2026 +0800|zerotier: bump version
-2c49f074|coolsnowwolf|Mon Nov 2 23:34:25 2026 +0800|qt6base: select SQLite column metadata support
-e11984b9|github-actions[bot]|Sun Nov 1 09:24:14 2026 +0000|ci: sync upstream packages
-d2aeba05|coolsnowwolf|Sat Oct 31 16:06:26 2026 +0800|airoha-xpon: retain mainline and BSP PCS APIs on Linux 6.18
-c3b018cf|coolsnowwolf|Sat Oct 31 12:40:16 2026 +0800|mihomo: bump to 1.19.33 and support Linux 7.3 EIP93
-e615b749|coolsnowwolf|Sat Oct 31 01:46:40 2026 +0800|node: preserve Highway compiler target exclusions
-0cfc5edc|coolsnowwolf|Sat Oct 31 00:13:56 2026 +0800|xray-core: update to 26.10.29 and refresh patches
-a5e66a9c|coolsnowwolf|Thu Oct 29 21:18:07 2026 +0800|xray-core: support legacy and library GHASH EIP93 backends
-1493192c|coolsnowwolf|Thu Oct 29 09:57:46 2026 +0800|pon: support Airoha BSP packages on Linux 6.18
-592c03cc|coolsnowwolf|Thu Oct 29 04:04:15 2026 +0800|luci-app-pon: distinguish unavailable services from invalid status JSON
-162de122|coolsnowwolf|Thu Oct 29 04:04:15 2026 +0800|airoha-pon-frontends: register BSP NVMEM cells on Linux 7.3
-70191654|coolsnowwolf|Thu Oct 29 02:54:52 2026 +0800|airoha-xpon: include the hex parser header directly
-ba57cef3|coolsnowwolf|Thu Oct 29 02:07:42 2026 +0800|pon: add independent Airoha BSP Linux 7.3 patch stacks
+ebf77af5|coolsnowwolf|Mon Dec 7 02:41:44 2026 +0800|fttr: default H3C downstream ports to four
+c615018f|coolsnowwolf|Mon Dec 7 02:39:05 2026 +0800|luci-app-fttr-setup: add simplified FTTR management
+0616058f|coolsnowwolf|Mon Dec 7 02:39:05 2026 +0800|fttr: verify HL202 Wi-Fi configuration per SSID
+a4c4fe6a|coolsnowwolf|Mon Dec 7 00:59:46 2026 +0800|fttr: fix QWRT management DHCP and HL202 SSID advertisement
+fbed2a22|github-actions[bot]|Sun Dec 6 10:35:06 2026 +0000|ci: sync upstream packages
+4a5a75b8|rowanchen-com|Sun Dec 6 15:29:48 2026 +0800|airoha-xpon: bound EPON TX recovery deferral and fix recovery edge cases
+b27dd6ff|coolsnowwolf|Sun Dec 6 15:55:16 2026 +0800|pon: move the setup wizard into the packages feed
+57fb2058|coolsnowwolf|Sat Dec 5 21:43:24 2026 +0800|pon: add GPON support for Gemtek XG2010G UBI
+017e1463|coolsnowwolf|Sat Dec 5 21:06:04 2026 +0800|luci-app-pon: support read-only hardware identity sources
+8ea75905|github-actions[bot]|Sat Dec 5 10:55:30 2026 +0000|ci: sync upstream packages
+3f823771|coolsnowwolf|Sat Dec 5 16:25:19 2026 +0800|Merge pull request #1161 from Internet1235/rust
+b25dc405|coolsnowwolf|Sat Dec 5 16:25:02 2026 +0800|Merge pull request #1160 from Internet1235/golang
+34db896a|coolsnowwolf|Sat Dec 5 16:23:00 2026 +0800|Revert "pon: add GPON mode for H3C HM2004-DU"
+55062144|Internet1235|Wed Dec 2 12:51:41 2026 +0800|rust: update to 1.100.1
+96130207|github-actions[bot]|Tue Dec 1 19:34:29 2026 +0000|ci: sync upstream packages
 
 
 </details>

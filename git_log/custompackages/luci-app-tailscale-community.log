@@ -1,25 +1,11 @@
 <details> <summary> <b>luci-app-tailscale-community new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/Tokisaki-Galaxy/luci-app-tailscale-community/compare/c223c542686c0ef88b225ca5625ee9bf89f23069...74312724a5a32746452d05c4404b87ea97081c39)  
+#### [:mega: Full Changelog. ](https://github.com/Tokisaki-Galaxy/luci-app-tailscale-community/compare/74312724a5a32746452d05c4404b87ea97081c39...241b8340c907b43cb75065af49a4b5f190010712)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-7431272|時崎 ギャラクシー|Fri Oct 30 19:43:27 2026 +0800|Merge pull request #100 from Tokisaki-Galaxy/fix/post-release-p2
-12e9079|tokisaki galaxy|Fri Oct 30 19:27:32 2026 +0800|fix(worker): age a lock without a timestamp from the directory mtime
-1fbce24|tokisaki galaxy|Fri Oct 30 19:27:32 2026 +0800|fix(rpcd): derive the firewall run id from clock()'s seconds and nanoseconds
-e864450|tokisaki galaxy|Fri Oct 30 19:18:59 2026 +0800|ci: drop qemu-user-static from the copilot setup job
-8eeb31d|tokisaki galaxy|Fri Oct 30 19:03:12 2026 +0800|fix(view): register the status poller once instead of on every render
-88c7225|tokisaki galaxy|Fri Oct 30 19:03:11 2026 +0800|fix(worker): never steal a lock that has not written its timestamp yet
-df232a1|tokisaki galaxy|Fri Oct 30 19:03:11 2026 +0800|fix(rpcd): filter syslog before truncating and give each firewall run a unique id
-4b9670e|時崎 ギャラクシー|Fri Oct 30 18:58:25 2026 +0800|Merge pull request #99 from Tokisaki-Galaxy/fix/pre-release-blockers
-f3c3d42|tokisaki galaxy|Fri Oct 30 18:41:00 2026 +0800|ci: publish only after lint passes and drop 23.05 support
-4f27110|tokisaki galaxy|Fri Oct 30 18:41:00 2026 +0800|fix(view): fall back to addNotification on LuCI releases without timed notices
-bd834b5|tokisaki galaxy|Fri Oct 30 18:41:00 2026 +0800|fix(init): gate 'tailscale set' options on the CLI version
-b0c704c|時崎 ギャラクシー|Fri Oct 30 17:57:17 2026 +0800|Merge pull request #98 from Tokisaki-Galaxy/fix/netfilter-mode-set-version
-a6aceaa|tokisaki galaxy|Fri Oct 30 13:14:11 2026 +0800|fix(init): only pass --netfilter-mode when 'tailscale set' supports it
-901a933|時崎 ギャラクシー|Fri Oct 30 12:59:19 2026 +0800|Merge pull request #95 from hcwhan/fix/reset-hostname-netfilter
-3f89748|時崎 ギャラクシー|Fri Oct 30 12:59:07 2026 +0800|Merge pull request #96 from hcwhan/fix/save-apply-set-service-enabled
-
-
+241b834|時崎 ギャラクシー|Fri Nov 20 16:05:21 2026 +0800|fix(firewall): bind the zone directly to tailscale0 (#104)
+4a4cdeb|時崎 ギャラクシー|Mon Nov 16 16:10:28 2026 +0800|Merge pull request #102 from Korov/debug
+ad537b2|Korov|Mon Nov 16 16:00:12 2026 +0800|fix(view): mask the custom login server auth key input
 </details>

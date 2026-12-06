@@ -1,14 +1,11 @@
 <details> <summary> <b>OpenAppFilter new commit log :rocket: </b> </summary>
 
-#### [:mega: Full Changelog. ](https://github.com/destan19/OpenAppFilter/compare/7fcf9e87dc75f7c28c74e09504a4efa0a2db3c92...0814b87f57181ef238b9a21604c999e98de73cf2)  
+#### [:mega: Full Changelog. ](https://github.com/destan19/OpenAppFilter/compare/0814b87f57181ef238b9a21604c999e98de73cf2...282ea051b10a4c0ffc67037d631793b655c50b9d)  
 :heavy_exclamation_mark: The list displays only the latest 15 commit logs.  
 
 SHA|Author|Date|Message
 -|-|-|-
-0814b87|destan19|Wed Oct 28 11:20:31 2026 +0800|Update version code
-f98661d|destan19|Tue Oct 27 15:24:40 2026 +0800|#369 Fix lan ifname config error
-db301c6|destan19|Tue Oct 27 15:12:29 2026 +0800|Modify version number
-f75e9ff|destan19|Tue Oct 27 15:10:37 2026 +0800|Optimize mobile display
-1667984|destan19|Tue Oct 27 15:09:51 2026 +0800|Remove dependency on the oaf_rule script
-d4147ab|destan19|Tue Oct 27 15:09:02 2026 +0800|Fix compilation errors in the 6.18 kernel
+282ea05|destan19|Wed Dec 2 17:08:35 2026 +0800|Improve online feature library updates and show device time and schedule status in rule popups
+35fbf5a|destan19|Wed Dec 2 17:08:13 2026 +0800|Persist feature library upgrade status, include device time in rule responses
+75e1aa8|destan19|Wed Dec 2 17:07:33 2026 +0800|Fix potential kernel lockups, use-after-free bugs, and memory leaks during client cleanup, rule reloads, and periodic reporting; bump to 7.0.3.
 </details>
